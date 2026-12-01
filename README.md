@@ -292,3 +292,12 @@ Usar `http://localhost:8081` para conservar el origen/callback autorizado. La co
 La Web y los cinco paquetes de entrega están disponibles con trazabilidad y CI aprobada. Persisten EQ-02/05/08/09 parciales, Android nativo, mapas/imágenes/reseñas, CD, DNS/CDN y despliegue público. Las 8 alertas npm moderadas y el mantenimiento de runtimes de Actions siguen documentados; no se ocultaron ni se cambiaron dependencias. Ambos repositorios conservan historiales independientes, sin duplicar código ni evidencias.
 
 [↑ Índice](#sprint2-indice)
+
+
+## Sprint 3 — publicación Web y cierre
+
+**[Abrir BARBEXA Web](https://barbexastyle.online)** · [Estado del Sprint 3](docs/sprint3/CIERRE.md).
+
+P008 y P009 completadas; CI/build/CD [46525077941](https://github.com/ErwinB23/barbexa/actions/runs/46525077941) para `d4f9a48`. Aceptación funcional pública M01–M16 confirmada por el responsable el 30/11/2026, sin navegadores, resoluciones ni métricas especificados. Limpieza de las seis cuentas y datos de prueba verificada; producción reabierta conservando 36 migraciones, dos buckets privados y controles originales. Cierre de P010 y 026 consolidado. Documentación del producto publicada en [`474d648`](https://github.com/ErwinB23/barbexa/commit/474d648da4caf57a2358736473d2658a64580929); [CI/CD del cierre](https://github.com/ErwinB23/barbexa/actions/runs/46572529154). Seguridad y observabilidad confirmadas por el responsable; limitaciones conservadas. Observaciones responsive/UX previas aplazadas, no resueltas. Los apartados anteriores conservan el estado histórico de Sprint 1 y Sprint 2.
+
+Lectura 1.000 VU y carga mixta 100 VU corresponden al laboratorio aislado, no a producción. La meta adicional de 2.000 VU no está acreditada. EQ-05 conserva su límite de una hora local. Android sigue aplazado. Cloudflare Web Analytics/RUM, Workers Logs, Supabase Observability/Logs y UptimeRobot Free operativos: métricas iniciales, sin trazabilidad distribuida completa. [Observabilidad](https://github.com/ErwinB23/barbexa/blob/main/docs/entrega/sprint3/OBSERVABILIDAD.md). Informe final y mejoras responsive todavía aplazados.
