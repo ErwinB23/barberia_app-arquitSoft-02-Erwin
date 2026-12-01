@@ -62,3 +62,7 @@ responsive/UX indicado en el registro histórico anterior. [Cierre 027](CIERRE-0
 producto b85c82d867a8db1f8c8d1feca5180fcc136c220c, [CI/CD 46582546190](https://github.com/ErwinB23/barbexa/actions/runs/46582546190) aprobada y versión pública verificada.
 Se mantienen los límites LCP/CLS, Android aplazado y la prohibición de elaborar
 todavía el informe final. Sin cambios backend, datos, configuración ni servicios.
+
+## Actualización 028 — confirmación y conservación de datos
+
+[Cierre 028](CIERRE-028.md): producto e84c7f4dd8f9bb5051f857c3fb4d8887768bde55, [CI/build/CD 46593490988](https://github.com/ErwinB23/barbexa/actions/runs/46593490988) aprobada. Toda limpieza posterior CANCELADA, incluida cualquier propuesta selectiva. Conservar todos los datos y enlaces existentes; sin correos a docente. Los recuentos de P010 son históricos, no estado actual. Sin informe final.

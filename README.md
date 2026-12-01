@@ -315,3 +315,12 @@ Los estados «responsive aplazado» anteriores son históricos; 027 cierra esa e
 con los límites de su evidencia. Android e informe final siguen aplazados.
 
 [Resultados, SHA, evidencias públicas y límites](docs/sprint3/CIERRE-027.md) · [BARBEXA Web](https://barbexastyle.online).
+
+
+## Actualización Web 028 — registro y confirmación
+
+Correcciones locales aprobadas y publicadas en [`e84c7f4`](https://github.com/ErwinB23/barbexa/commit/e84c7f4dd8f9bb5051f857c3fb4d8887768bde55); [CI/build/CD 46593490988](https://github.com/ErwinB23/barbexa/actions/runs/46593490988) satisfactorios y versión pública verificada. Confirmación BARBEXA sin segundo formulario, nombre/teléfono recuperados tras verificar el correo y entrada al inicio; estabilidad al reanudar con PKCE/RLS activos. Registro visual conservado. Correo español/remitente BARBEXA guardado por el responsable; límites de comprobación explícitos.
+
+**Limpieza CANCELADA completamente.** Conservar todas las cuentas, perfiles, invitaciones, sesiones, registros y archivos actuales, también docente y cuenta personal. No invalidar enlaces ni reenviar correos. P010 y propuestas anteriores son antecedentes sin autorización de borrado actual.
+
+[Cierre, SHA, evidencias y límites](docs/sprint3/CIERRE-028.md) · [BARBEXA Web](https://barbexastyle.online). Sin informe final ni Android.

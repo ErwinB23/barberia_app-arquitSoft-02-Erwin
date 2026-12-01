@@ -1,0 +1,17 @@
+{
+  "ownerConfirmedSaved": true,
+  "date": "2026-12-01",
+  "source": "Explicit project owner confirmation of Supabase Dashboard changes and UTF-8 Preview",
+  "projectRef": "vuoncrtkkkquvddunrxx",
+  "subject": "Confirma tu cuenta de BARBEXA",
+  "senderName": "BARBEXA",
+  "senderAddress": "no-reply@auth.barbexastyle.online",
+  "templatePath": "supabase/templates/confirmation.html",
+  "templateSha256": "27a2fa3e8a34e5ae4b1f6f659fd8b15aed7f76c1b6daae646442034a25eb8004",
+  "mandatoryConfirmationPreserved": true,
+  "smtpCredentialsAndProviderPreserved": true,
+  "noAdditionalEmailsSent": true,
+  "noDataDeletedOrLinksInvalidated": true,
+  "independentManagementRead": false,
+  "newEmailDeliveryTest": false
+}

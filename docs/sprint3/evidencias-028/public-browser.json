@@ -1,0 +1,178 @@
+{
+  "passed": true,
+  "sha": "9aed3d1414845a47ce6228308a49835322b521eb",
+  "checkedAtUtc": "2026-12-01T06:48:50.584Z",
+  "context": "Fresh anonymous Chromium; TLS verified using system CAs",
+  "checks": [
+    {
+      "route": "/sign-up",
+      "http": 200,
+      "documentLoaded": true
+    },
+    {
+      "route": "/sign-up",
+      "reload": true
+    },
+    {
+      "route": "/confirm-email",
+      "modernConfirmation": true,
+      "noAdditionalProfileForm": true,
+      "loginFallback": true,
+      "anonymousFocusScreenRemainedMounted": true,
+      "noPrivateAccessClaim": true
+    },
+    {
+      "route": "/confirm-email",
+      "reload": true
+    },
+    {
+      "route": "/auth/callback",
+      "modernConfirmation": true,
+      "noAdditionalProfileForm": true,
+      "loginFallback": true,
+      "anonymousFocusScreenRemainedMounted": true,
+      "noPrivateAccessClaim": true
+    },
+    {
+      "route": "/auth/callback",
+      "reload": true
+    },
+    {
+      "route": "/sign-in",
+      "http": 200,
+      "documentLoaded": true
+    },
+    {
+      "route": "/sign-in",
+      "reload": true
+    },
+    {
+      "route": "/forgot-password",
+      "http": 200,
+      "documentLoaded": true
+    },
+    {
+      "route": "/forgot-password",
+      "reload": true
+    },
+    {
+      "publicAuthSettings": true,
+      "emailConfirmationMandatory": true,
+      "googleProviderEnabled": true,
+      "noLoginOrEmailSent": true
+    }
+  ],
+  "uncaughtJavaScriptErrors": [],
+  "blockedBackendWrites": [],
+  "analyticsResponses": [
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.js",
+      "http": 200
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "/cdn-cgi/rum",
+      "http": 204
+    },
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.js",
+      "http": 200
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "/cdn-cgi/rum",
+      "http": 204
+    },
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.js",
+      "http": 200
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "/cdn-cgi/rum",
+      "http": 204
+    },
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.js",
+      "http": 200
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "/cdn-cgi/rum",
+      "http": 204
+    },
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.js",
+      "http": 200
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "/cdn-cgi/rum",
+      "http": 204
+    },
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.js",
+      "http": 200
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "/cdn-cgi/rum",
+      "http": 204
+    },
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.js",
+      "http": 200
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "/cdn-cgi/rum",
+      "http": 204
+    },
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.js",
+      "http": 200
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "/cdn-cgi/rum",
+      "http": 204
+    },
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.js",
+      "http": 200
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "/cdn-cgi/rum",
+      "http": 204
+    },
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.js",
+      "http": 200
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "/cdn-cgi/rum",
+      "http": 204
+    }
+  ],
+  "noAccountsOrBusinessRecordsCreated": true,
+  "noExistingSessionsAccessedOrRevoked": true,
+  "noTeacherEmail": true,
+  "noLinkConsumedOrInvalidated": true,
+  "limits": [
+    "Anonymous rendering and focus smoke, not a real registration/login",
+    "Actual PKCE/profile/recovery verified locally; Google real not repeated",
+    "Sender/template application requires Dashboard verification; no test email sent"
+  ]
+}

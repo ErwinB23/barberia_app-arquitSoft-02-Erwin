@@ -1,0 +1,36 @@
+{
+  "repo": "barbexa",
+  "public": true,
+  "mainSha": "e84c7f4dd8f9bb5051f857c3fb4d8887768bde55",
+  "expectedSha": "e84c7f4dd8f9bb5051f857c3fb4d8887768bde55",
+  "shaMatches": true,
+  "runId": 46593490988,
+  "runUrl": "https://github.com/ErwinB23/barbexa/actions/runs/46593490988",
+  "runSha": "e84c7f4dd8f9bb5051f857c3fb4d8887768bde55",
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "quality",
+      "url": "https://github.com/ErwinB23/barbexa/actions/runs/46593490988/job/142456814787",
+      "status": "completed",
+      "conclusion": "success",
+      "currentStep": null
+    },
+    {
+      "name": "Build public production artifact after CI",
+      "url": "https://github.com/ErwinB23/barbexa/actions/runs/46593490988/job/142459647677",
+      "status": "completed",
+      "conclusion": "success",
+      "currentStep": null
+    },
+    {
+      "name": "Deploy CI-approved main to Pages",
+      "url": "https://github.com/ErwinB23/barbexa/actions/runs/46593490988/job/142460699197",
+      "status": "completed",
+      "conclusion": "success",
+      "currentStep": null
+    }
+  ],
+  "checkedAtUtc": "2026-12-01T06:59:28.9662088Z"
+}

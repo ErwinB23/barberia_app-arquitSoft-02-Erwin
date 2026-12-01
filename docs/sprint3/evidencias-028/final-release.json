@@ -1,0 +1,37 @@
+{
+  "checkedAtUtc": "2026-12-01T07:06:45.3476997Z",
+  "implementationSha": "9aed3d1414845a47ce6228308a49835322b521eb",
+  "identicalApplicationAssets": 32,
+  "noNewAccountLoginEmailOrDataOperation": true,
+  "routes": [
+    {
+      "cacheControl": "no-cache",
+      "http": 200,
+      "route": "/"
+    },
+    {
+      "cacheControl": "no-cache",
+      "http": 200,
+      "route": "/confirm-email"
+    },
+    {
+      "cacheControl": "no-store",
+      "http": 200,
+      "route": "/auth/callback"
+    },
+    {
+      "cacheControl": "no-cache",
+      "http": 200,
+      "route": "/sign-up"
+    },
+    {
+      "cacheControl": "no-cache",
+      "http": 200,
+      "route": "/sign-in"
+    }
+  ],
+  "sha": "e84c7f4dd8f9bb5051f857c3fb4d8887768bde55",
+  "reuseOfApprovedImplementationBrowserCheck": true,
+  "allAssetPathsAndHashesIdentical": true,
+  "passed": true
+}
