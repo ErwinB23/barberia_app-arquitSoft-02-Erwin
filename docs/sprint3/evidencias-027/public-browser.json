@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "sha": "b85c82d867a8db1f8c8d1feca5180fcc136c220c",
+  "checkedAtUtc": "2026-12-01T05:36:02.884Z",
+  "context": "Fresh unauthenticated Chromium context; TLS validation enabled",
+  "checks": [
+    {
+      "route": "/",
+      "width": 320,
+      "noHorizontalOverflow": true,
+      "primaryControlsVisible": true
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "noHorizontalOverflow": true,
+      "primaryControlsVisible": true
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "noHorizontalOverflow": true,
+      "primaryControlsVisible": true
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "noHorizontalOverflow": true,
+      "primaryControlsVisible": true
+    },
+    {
+      "route": "/",
+      "image": {
+        "path": "/images/login-barbershop-1920x1080.generated.webp",
+        "complete": true,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "route": "/",
+      "directReloadPassed": true
+    },
+    {
+      "route": "/sign-in",
+      "width": 320,
+      "noHorizontalOverflow": true,
+      "primaryControlsVisible": true
+    },
+    {
+      "route": "/sign-in",
+      "width": 390,
+      "noHorizontalOverflow": true,
+      "primaryControlsVisible": true
+    },
+    {
+      "route": "/sign-in",
+      "width": 768,
+      "noHorizontalOverflow": true,
+      "primaryControlsVisible": true
+    },
+    {
+      "route": "/sign-in",
+      "width": 1440,
+      "noHorizontalOverflow": true,
+      "primaryControlsVisible": true
+    },
+    {
+      "route": "/sign-in",
+      "image": {
+        "path": "/images/login-barbershop-1920x1080.generated.webp",
+        "complete": true,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "route": "/sign-in",
+      "directReloadPassed": true
+    },
+    {
+      "route": "/technical",
+      "redirectedToLanding": true
+    }
+  ],
+  "uncaughtJavaScriptErrors": [],
+  "analyticsNetworkObservations": [
+    {
+      "host": "static.cloudflareinsights.com",
+      "path": "beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "http": 200,
+      "method": "GET"
+    },
+    {
+      "host": "barbexastyle.online",
+      "path": "cdn-cgi/rum",
+      "http": 204,
+      "method": "POST"
+    }
+  ],
+  "blockedBackendMutationAttempts": [],
+  "newUsersOrBusinessRecordsCreated": 0,
+  "scope": "Focused public anonymous presentation/transport smoke only; authenticated navigation retained from approved local evidence; no full acceptance or performance benchmark repeated",
+  "noNewRumMetricClaim": true
+}

@@ -301,3 +301,17 @@ La Web y los cinco paquetes de entrega están disponibles con trazabilidad y CI 
 P008 y P009 completadas; CI/build/CD [46525077941](https://github.com/ErwinB23/barbexa/actions/runs/46525077941) para `d4f9a48`. Aceptación funcional pública M01–M16 confirmada por el responsable el 30/11/2026, sin navegadores, resoluciones ni métricas especificados. Limpieza de las seis cuentas y datos de prueba verificada; producción reabierta conservando 36 migraciones, dos buckets privados y controles originales. Cierre de P010 y 026 consolidado. Documentación del producto publicada en [`474d648`](https://github.com/ErwinB23/barbexa/commit/474d648da4caf57a2358736473d2658a64580929); [CI/CD del cierre](https://github.com/ErwinB23/barbexa/actions/runs/46572529154). Seguridad y observabilidad confirmadas por el responsable; limitaciones conservadas. Observaciones responsive/UX previas aplazadas, no resueltas. Los apartados anteriores conservan el estado histórico de Sprint 1 y Sprint 2.
 
 Lectura 1.000 VU y carga mixta 100 VU corresponden al laboratorio aislado, no a producción. La meta adicional de 2.000 VU no está acreditada. EQ-05 conserva su límite de una hora local. Android sigue aplazado. Cloudflare Web Analytics/RUM, Workers Logs, Supabase Observability/Logs y UptimeRobot Free operativos: métricas iniciales, sin trazabilidad distribuida completa. [Observabilidad](https://github.com/ErwinB23/barbexa/blob/main/docs/entrega/sprint3/OBSERVABILIDAD.md). Informe final y mejoras responsive todavía aplazados.
+
+
+## Actualización Web 027 — responsive, UX e imágenes
+
+El responsable aceptó el recorrido visual y funcional local el 01/12/2026. Mejoras
+publicadas en [`b85c82d`](https://github.com/ErwinB23/barbexa/commit/b85c82d867a8db1f8c8d1feca5180fcc136c220c); [CI/build/CD 46582546190](https://github.com/ErwinB23/barbexa/actions/runs/46582546190) satisfactorios para el mismo SHA y versión pública comprobada.
+
+87 pruebas focalizadas y 594 combinaciones de vista/anchura locales conservadas.
+Cuatro WebP reducen 78,01 % sus bytes conjuntos, con originales/dimensiones intactos.
+CLS histórico de favoritos no reproducido; no nuevas mejoras LCP/CLS acreditadas.
+Los estados «responsive aplazado» anteriores son históricos; 027 cierra esa etapa
+con los límites de su evidencia. Android e informe final siguen aplazados.
+
+[Resultados, SHA, evidencias públicas y límites](docs/sprint3/CIERRE-027.md) · [BARBEXA Web](https://barbexastyle.online).

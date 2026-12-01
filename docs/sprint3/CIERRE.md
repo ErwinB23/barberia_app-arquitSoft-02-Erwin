@@ -54,3 +54,11 @@ hasta su revocación verificada. Pages CD y secretos operativos permanecen.
 
 El informe final, mejoras responsive y oportunidades LCP/login y CLS/favoritos
 quedan expresamente aplazados; no impiden el cierre de la etapa de despliegue 026.
+
+## Actualización posterior — cierre 027
+
+La aceptación y publicación Web de 027 sustituyen únicamente el aplazamiento
+responsive/UX indicado en el registro histórico anterior. [Cierre 027](CIERRE-027.md):
+producto b85c82d867a8db1f8c8d1feca5180fcc136c220c, [CI/CD 46582546190](https://github.com/ErwinB23/barbexa/actions/runs/46582546190) aprobada y versión pública verificada.
+Se mantienen los límites LCP/CLS, Android aplazado y la prohibición de elaborar
+todavía el informe final. Sin cambios backend, datos, configuración ni servicios.
